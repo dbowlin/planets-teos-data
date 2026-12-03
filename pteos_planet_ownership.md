@@ -1,4 +1,4 @@
-# Planets: TEOS v2.02 - Default Planet Ownership, Bank Availability, and Alliance Headquarters
+# Planets: TEOS v2.02 - Default Planet Ownership, Bank Availability, and Headquarters
 
 | Planet | Default Planet Ownership | Bank Available | Headquarters |
 | :---- | :---- | :---- | :---- |
